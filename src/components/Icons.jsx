@@ -220,3 +220,20 @@ export function SpotifyDockIcon({ size = 54 }) {
     </svg>
   )
 }
+
+export function TourDockIcon({ size = 54 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 64 64">
+      <defs>
+        <linearGradient id="tourGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#5fd3c0" />
+          <stop offset="100%" stopColor="#1f9d8a" />
+        </linearGradient>
+      </defs>
+      <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#tourGrad)" />
+      <path d="M12 22c0-1.7 1.3-3 3-3h10l4 4h20c1.7 0 3 1.3 3 3v19c0 1.7-1.3 3-3 3H15c-1.7 0-3-1.3-3-3z" fill="#fff" />
+      <circle cx="32" cy="35" r="7" fill="#1f9d8a" />
+      <circle cx="32" cy="35" r="2.6" fill="#fff" />
+    </svg>
+  )
+}

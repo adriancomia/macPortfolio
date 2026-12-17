@@ -1,5 +1,5 @@
 import { useRef, useState, useCallback, useEffect } from 'react'
-import { ProjectsDockIcon, CVDockIcon, ContactDockIcon, CodeDockIcon, LinkedInDockIcon, TrashDockIcon, YoutubeDockIcon,SpotifyDockIcon } from './Icons.jsx'
+import { ProjectsDockIcon, CVDockIcon, ContactDockIcon, CodeDockIcon, LinkedInDockIcon, TrashDockIcon, YoutubeDockIcon,SpotifyDockIcon,TourDockIcon } from './Icons.jsx'
 import { contact } from '../data/profile.js'
 
 const APP_ICONS = {
@@ -11,7 +11,7 @@ const APP_ICONS = {
   trash: TrashDockIcon,
   youtube: YoutubeDockIcon,
   spotify: SpotifyDockIcon,
-
+  tour: TourDockIcon,
 }
 
 const DOCK_APPS = [
@@ -22,7 +22,7 @@ const DOCK_APPS = [
   { id: 'linkedin', label: 'LinkedIn', kind: 'external', href: contact.linkedin, image: '/icons/linkedin.png', size: 53 },
   { id: 'youtube', label: 'YouTube', kind: 'window', image: '/icons/ytlogo.png', size: 53 },
   { id: 'spotify', label: 'Spotify', kind: 'window',image: '/icons/spotifylogo.png', size: 53 },
-
+  { id: 'tour', label: 'Educational Tour', kind: 'window', image: '/icons/TourDockIcon.png', size: 55 },
 ]
 
 const BASE = 54

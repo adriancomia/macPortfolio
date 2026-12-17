@@ -10,6 +10,7 @@ export const profile = {
 export const contact = {
   email: 'adrian.comia0516@gmail.com',
   github: 'https://github.com/adriancomia',
+  linkedin: 'https://www.linkedin.com/in/adrian-comia-658924376/',
 }
 
 export const skills = [

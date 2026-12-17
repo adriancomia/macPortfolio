@@ -638,3 +638,50 @@ a { color: inherit; }
 
 .spotify-bottom-bar { flex-shrink: 0; border-top: 1px solid #222; background: #000; }
 .spotify-bottom-bar iframe { display: block; }
+
+.tour-app { position: relative; }
+.tour-main { flex: 1; display: flex; flex-direction: column; min-width: 0; background: #fff; overflow: hidden; }
+.tour-scroll { flex: 1; overflow: auto; padding: 16px 18px; }
+.tour-subtitle { margin: 0 0 16px; font-size: 12px; color: #777; }
+.tour-place { margin-bottom: 24px; }
+.tour-place-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 1px solid #e4e4e8; padding-bottom: 5px; margin-bottom: 8px; }
+.tour-place-head h3 { margin: 0; font-size: 14px; color: #1d1d1f; }
+.tour-place-head span { font-size: 11px; color: #999; }
+.tour-place-desc { margin: 0 0 12px; font-size: 12px; color: #444; line-height: 1.5; }
+.tour-empty { font-size: 11.5px; color: #aaa; font-style: italic; margin: 6px 0 0; }
+.tour-photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 12px; }
+.tour-photo { background: none; border: none; padding: 0; cursor: pointer; text-align: left; display: flex; flex-direction: column; gap: 5px; }
+.tour-photo img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.15); display: block; transition: transform .15s; }
+.tour-photo:hover img { transform: scale(1.03); }
+.tour-photo span { font-size: 10.5px; color: #666; line-height: 1.3; }
+
+.tour-journal-row { cursor: pointer; }
+.tour-textedit { flex: 1; display: flex; flex-direction: column; min-height: 0; background: #fff; }
+.tour-textedit-bar { display: flex; align-items: center; gap: 12px; padding: 8px 14px; background: #f6f6f8; border-bottom: 1px solid #e2e2e6; flex-shrink: 0; }
+.tour-textedit-bar button { background: none; border: none; color: #2e7cf6; font-size: 12px; font-weight: 600; cursor: pointer; }
+.tour-textedit-bar span { font-size: 12px; color: #555; }
+.tour-textedit-body { flex: 1; margin: 0; padding: 18px 22px; overflow: auto; font-family: 'SF Mono', Menlo, Consolas, monospace; font-size: 12.5px; line-height: 1.65; color: #222; white-space: pre-wrap; word-wrap: break-word; }
+
+.tour-cert-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+.tour-cert { display: flex; flex-direction: column; gap: 8px; }
+.tour-cert img { width: 100%; border-radius: 8px; box-shadow: 0 3px 12px rgba(0,0,0,.18); display: block; }
+.tour-cert-placeholder {
+  aspect-ratio: 4/3; border: 2px dashed #d0d4dc; border-radius: 8px; background: #fafbfc;
+  display: flex; align-items: center; justify-content: center; color: #aaa; font-size: 11.5px; text-align: center; padding: 10px;
+}
+.tour-cert span { font-size: 12px; font-weight: 600; color: #1d1d1f; }
+
+.tour-lightbox {
+  position: absolute; inset: 0; z-index: 20; background: rgba(0,0,0,.88);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px;
+}
+.tour-lightbox img { max-width: 100%; max-height: calc(100% - 50px); object-fit: contain; border-radius: 6px; }
+.tour-lightbox-caption { color: #ddd; font-size: 12px; margin: 10px 0 0; text-align: center; }
+.tour-lightbox-close { position: absolute; top: 10px; right: 12px; background: none; border: none; color: #fff; font-size: 18px; cursor: pointer; }
+.tour-lightbox-nav {
+  position: absolute; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; border-radius: 50%;
+  border: none; background: rgba(255,255,255,.2); color: #fff; font-size: 22px; line-height: 1; cursor: pointer;
+}
+.tour-lightbox-nav:hover { background: rgba(255,255,255,.35); }
+.tour-lightbox-prev { left: 12px; }
+.tour-lightbox-next { right: 12px; }
