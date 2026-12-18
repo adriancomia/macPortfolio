@@ -13,8 +13,12 @@ export default function ContactApp() {
       `${message}\n\n— sent from the portfolio contact form\nReply to: ${fromEmail || '(not provided)'}`
     )
     const mailSubject = encodeURIComponent(subject || 'Hello from your portfolio')
-    window.location.href = `mailto:${contact.email}?subject=${mailSubject}&body=${body}`
-    setSent(true)
+    window.open(
+      `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contact.email)}&su=${mailSubject}&body=${body}`,
+      '_blank',
+      'noopener,noreferrer'
+    )
+        setSent(true)
   }
 
   return (
@@ -60,8 +64,7 @@ export default function ContactApp() {
 
       <div className="mail-footer">
         {sent
-          ? "Your email app should be opening now — if nothing happened, email me directly instead."
-          : "If you'd like to talk about an internship, a project, or just have a chat, leave me a message and I'll get back to you as soon as possible!"}
+          ? "Gmail should have opened in a new tab. If nothing happened, allow pop-ups for this site or email me directly."          : "If you'd like to talk about an internship, a project, or just have a chat, leave me a message and I'll get back to you as soon as possible!"}
       </div>
     </div>
   )

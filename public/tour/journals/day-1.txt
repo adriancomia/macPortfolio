@@ -1,4 +1,10 @@
-Day 1 - [Destination / Activity]
-Date: [Month Day, Year]
+Day 1 - Jairosoft Inc.
 
-[Write your journal entry here.]
+During the first day of our educational tour, we visited Jairosoft Inc., where we learned about the company's services and opportunities for students and aspiring IT professionals. The visit gave me a better understanding of how the company uses different technologies to provide solutions and help people develop their skills.
+
+Learnings:
+- Learned about Bubble.io and how it is used for no-code application development.
+- Learned about their free TESDA training programs and how they help people improve their technical skills.
+- Gained information about their internship programs and the opportunities available for students.
+- Understood how no-code platforms can make application development easier and faster.
+- Learned about the importance of continuous learning and gaining practical experience in the IT industry.

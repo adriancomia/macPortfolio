@@ -1,4 +1,12 @@
-Day 2 - [Destination / Activity]
-Date: [Month Day, Year]
+Day 2 - Active Systems Davao 
 
-[Write your journal entry here.]
+
+During the second day of our educational tour, we visited Active Systems Davao, where we learned about their business management software called ActiveOne ERP. They explained how their software helps businesses manage their daily operations, including accounting, inventory, sales, and purchasing. We also learned how they provide different software solutions for industries such as retail, restaurants, and hotels.
+
+Learnings:
+- Learned about ActiveOne ERP and how it helps businesses manage their operations.
+- Understood how accounting and finance systems help track business transactions and generate financial reports.
+- Learned how inventory management keeps track of stocks, products, and warehouse supplies.
+- Discovered how their software provides solutions for restaurants, retail stores, and hotels.
+- Learned about their technical support services, staff training, and system implementation.
+- Gained a better understanding of how software helps businesses improve efficiency and organize their operations.

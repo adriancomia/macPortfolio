@@ -1,5 +1,5 @@
 import { useRef, useState, useEffect, useCallback } from 'react'
-
+let openCount = 0
 export default function Window({
   id,
   title,
@@ -17,7 +17,12 @@ export default function Window({
   isMobile,
   dockTarget,
 }) {
-  const [pos, setPos] = useState(initialPos)
+    const [pos, setPos] = useState(() => {
+    const offset = ((openCount++ % 5) - 2) * 26
+    const x = Math.max(12, Math.round((window.innerWidth - initialSize.width) / 2) + offset)
+    const y = Math.max(40, Math.round((window.innerHeight - initialSize.height) / 2) - 30 + offset)
+    return { x, y }
+  })
   const [size, setSize] = useState(initialSize)
   const [closing, setClosing] = useState(false)
   const [minimizing, setMinimizing] = useState(false)
@@ -92,8 +97,7 @@ export default function Window({
   if (isMinimized) return null
 
   const style = isMaximized || isMobile
-      ? { top: 28, left: 0, width: '100%', height: 'calc(100% - 28px)', zIndex }
-      : {
+        ? { top: 28, left: 0, width: '100%', height: 'calc(100% - 28px - 130px)', zIndex }      : {
           top: pos.y,
           left: pos.x,
           width: size.width,

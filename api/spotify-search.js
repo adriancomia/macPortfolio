@@ -1,3 +1,8 @@
+async function readJson(r) {
+  const text = await r.text()
+  try { return JSON.parse(text) } catch { return { raw: text } }
+}
+
 export default async function handler(req, res) {
   const DEBUG_VERSION = 'v4-debug'
   const query = req.query.q
@@ -21,8 +26,8 @@ export default async function handler(req, res) {
       },
       body: 'grant_type=client_credentials',
     })
-    const tokenData = await tokenRes.json()
-    if (!tokenRes.ok || !tokenData.access_token) {
+    const tokenData = await readJson(tokenRes)
+        if (!tokenRes.ok || !tokenData.access_token) {
       res.status(500).json({ error: 'Spotify auth failed', detail: tokenData, version: DEBUG_VERSION })
       return
     }
@@ -31,8 +36,8 @@ export default async function handler(req, res) {
     const searchRes = await fetch(searchUrl, {
       headers: { Authorization: `Bearer ${tokenData.access_token}` },
     })
-    const searchData = await searchRes.json()
-    if (!searchRes.ok) {
+    const searchData = await readJson(searchRes)
+        if (!searchRes.ok) {
       res.status(500).json({
         error: 'Spotify search failed',
         detail: searchData,

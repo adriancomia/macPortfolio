@@ -160,17 +160,8 @@ a { color: inherit; }
   position: relative;
 }
 .mac-window:not(.is-active) .mac-titlebar { background: #f1f1f3; }
-.mac-traffic { display: flex; gap: 8px; align-items: center; z-index: 1; }
-.mac-traffic-spacer { visibility: hidden; }
-.mac-dot {
-  width: 13px; height: 13px; border-radius: 50%; border: none;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 8px; line-height: 1; color: transparent; cursor: pointer; padding: 0;
-}
+  
 .mac-titlebar:hover .mac-dot { color: rgba(0,0,0,.55); }
-.mac-dot-close { background: #ff5f57; }
-.mac-dot-min { background: #febc2e; }
-.mac-dot-zoom { background: #28c840; }
 .mac-titlebar-text {
   position: absolute; left: 0; right: 0; text-align: center;
   font-size: 12.5px; font-weight: 600; color: #3a3a3c; pointer-events: none;
@@ -685,3 +676,16 @@ a { color: inherit; }
 .tour-lightbox-nav:hover { background: rgba(255,255,255,.35); }
 .tour-lightbox-prev { left: 12px; }
 .tour-lightbox-next { right: 12px; }
+.mac-traffic { display: flex; flex-direction: row; gap: 9px; align-items: center; z-index: 1; }
+.mac-dot {
+  position: relative;
+  width: 16px; height: 16px; border-radius: 50%; border: none;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 700; line-height: 1; color: transparent; cursor: pointer; padding: 0;
+}
+.mac-dot::after { content: ''; position: absolute; inset: -6px; }
+
+.mac-dot-close { background: #ff5f57; }
+.mac-dot-min { background: #febc2e; }
+.mac-dot-zoom { background: #28c840; }
+.mac-titlebar:hover .mac-dot { color: rgba(0,0,0,.55); }

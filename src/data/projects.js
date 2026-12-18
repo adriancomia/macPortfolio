@@ -24,4 +24,22 @@ export const projects = [
     demo: 'https://gymbuddyph.vercel.app/',
     icon: 'mobile',
   },
+    {
+    title: 'NetAuto-CRUD',
+    description: 'A Python network automation tool that uses Netmiko to perform create, read, update, and delete operations on a virtual Cisco network of two routers and a switch running in EVE-NG.',
+    stack: ['Python', 'Netmiko', 'Cisco IOS', 'EVE-NG', 'VirtualBox'],
+    github: 'https://github.com/adriancomia/NetAuto-CRUD',
+    demo: null,
+    icon: 'server',
+    screenshots: [],
+  },
+  {
+    title: 'Meridian Davao',
+    description: 'A hotel reservation system with room browsing, a four-step booking flow with double-booking protection, and a staff admin panel for reservations, rooms, and guests.',
+    stack: ['PHP', 'MySQL', 'HTML/CSS/JS'],
+    github: 'https://github.com/adriancomia/hotelBookingSystem',
+    demo: null,
+    icon: 'web',
+    screenshots: [],
+  },
 ]
